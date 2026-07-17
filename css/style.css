@@ -1,0 +1,20 @@
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16pt;
+    color:red;
+}
+.alinha{
+    text-align: center;
+}
+.tamnaho{
+    font-size: 20pr;
+}
+.cor{
+    color: rgb(62, 52, 62);
+}
+#tamanho{
+    font-size: 35pt;
+}
+#color{
+    color:blue;
+}
