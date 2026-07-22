@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contato</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
-    <ul>
+<body class="fundo">
+    <ul id="menu">
         <li>
             <a href="index.html">Home</a>
         </li>
@@ -15,23 +15,49 @@
             <a href="contato.html">Contato</a>
         </li>
     </ul>
-    <h1>Entre em contato comigo</h1>
-    <form>
-    <label for="nome"></label>
-    <input type="email">Email>
-    <br>
-    <label for="assunto">Assunto</label>
-    <textarea name="assunto" id="assunto" cols="60" rows="5"></textarea>
-    <br>
-    <button type="button"></button>
-    </form>
-
-    <p>
+    <h1 class="center titulo">Entre em contato comigo</h1>
+    <div class="container texto">
+        <div class="p-30">
+        <form>
+        <label for="nome">Nome</label><br>
+        <input type="nome" id="nome">
+        <br>
+        <label for="email">Email</label><br>
+        <input type="email" id="email">
+        <br>
+        <label for="assunto">Assunto</label><br>
+        <textarea name="assunto" id="assunto" cols="60" rows="5"></textarea>
+        <br>
+        <button type="button" style="background-color: red; padding: 15px; color: white ; ">Enviar</button>
+        </form>
+        </div>
+        <div>
+            <p>
         Rua Moreira de Godói, 226
     </p>
     <p>
         Ipiranga - São Paulo/SP
     </p>
     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7312.67559686601!2d-46.611483199999995!3d-23.592215300000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57a5620a55f1%3A0xe5cb82e6f52522cd!2sSenai%20Ipiranga%20(Automobil%C3%ADstica)!5e0!3m2!1spt-BR!2sbr!4v1784161863032!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-</body>
+        </div>
+  
+</body> 
+</div>
+<hr>
+<div class="container">
+    <a href="https://www.linkdin.com/feed/"target="_blank">
+        <img class="tm-social p-30 rs1" src="../assets/img/linkdin.jpeg" alt="logo linkdin">
+    </a>
+    <a href="https://www.facebook.com/feed"target="_blank">
+        <img class="tm-social p-30 rs1" src="../assets/img/facebook.jpeg" alt="logo facebook">
+    </a>
+    <a href="https://www.instagram.com/feed" target="_blank">
+        <img class="tm-social p-30 rs1" src="../assets/img/instagram.jpeg" alt="logo instagram">
+    </a>
+
+</div>   
+<p class="center texto">
+    Todos os direitos reservados Jonas &copy;
+
+</p>
 </html>
